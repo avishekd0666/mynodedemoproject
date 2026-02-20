@@ -1,0 +1,12 @@
+{
+  "name": "mynodedemoproject",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Riman Das",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "Welcome new node proj"
+  }
+}
